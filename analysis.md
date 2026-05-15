@@ -127,4 +127,128 @@ job:
 
 ## 6. 최종 산출물
 
-(8단계 완료 후 추가 예정)
+### 6.1 제안서 사이트 URL
+https://proposal-router.claude-ai-b27.workers.dev/proposal-saju-mansaeryeok-chatbot/
+
+### 6.2 지원 금액
+34,000,000원
+
+### 6.3 지원 기간
+120일
+
+### 6.4 클라이언트 질문 답변
+공고에 별도 클라이언트 질문 없음. 다만 공고 본문 "월 단위 유지보수·고도화 프로젝트 의뢰 예정 (미팅 시 논의)" 항목은 미팅 시 협의 사항으로 제안서에 명시.
+
+### 6.5 지원 내용 (전체 텍스트 — 위시켓 "지원 내용" 필드에 그대로 복사)
+
+```
+안녕하세요, AI기반 사주 만세력 운세 챗봇 및 플랫폼 구축 프로젝트에 지원합니다.
+
+본 프로젝트에 대한 상세 제안서(견적서, 공수계산서, PRD, 일정, 포트폴리오)를 별도 페이지로 준비하였습니다. 아래 링크에서 확인해 주시면 감사하겠습니다.
+▶ 제안서 상세 페이지: https://proposal-router.claude-ai-b27.workers.dev/proposal-saju-mansaeryeok-chatbot/
+▶ 위시켓 포트폴리오: https://www.wishket.com/partners/p/blueverse1/
+
+---
+
+<프로젝트 진행 제안>
+
+■ 프로젝트 분석
+- 사주·성명학 데이터 기반 AI 분석관 챗봇으로 맞춤형 리포트를 제공하는 프리미엄 운세 플랫폼 (웹·Android·iOS 전 채널)
+- 핵심 차별화: 챗봇 인터랙티브 UX + 자동 PDF 리포트 + 명품관·프라이빗 뱅킹 톤 브랜딩
+- 참고 사이트 청월당 분석 결과 반영: 카테고리 기반 상품군 분리, 웹툰 캐릭터 톤 챗봇, 흑백 + 골드 프리미엄 컬러, 다층 가격 구조
+- 우선순위(1순위 산출물 완성도) 부합하도록 120일 일정 + 충분한 QA·앱 마켓 심사 기간 확보
+
+■ 작업 일정
+
+[Phase 1] Day 1–15 : 기획·설계
+- 요구사항 정의서, 화면 정의서, DB·API 명세서, 성명학 알고리즘 사양서 (클라이언트 제공 자료 기반)
+
+[Phase 2] Day 16–35 : UI/UX 디자인
+- Figma 디자인 시스템(프리미엄 흑백 + 골드 포인트), 웹·앱 30+ 화면 디자인, AI 분석관 챗봇 캐릭터·아이콘
+
+[Phase 3] Day 30–70 : 백엔드·분석 엔진
+- 만세력 API 연동·캐싱, 성명학 알고리즘 구현·단위 테스트, AI 챗봇(LLM) 엔진, PDF 자동 생성, 인증·결제
+
+[Phase 4] Day 40–85 : 반응형 웹 프론트엔드
+- 챗봇 UI, 정보 입력 폼, 결제, 결과 화면, 마이페이지 (모바일·PC 반응형)
+
+[Phase 5] Day 55–95 : 모바일 앱 (Flutter)
+- Android·iOS 빌드, 푸시(FCM·APNs), 인앱 결제, 마켓 등록·심사
+
+[Phase 6] Day 70–95 : 관리자 페이지
+- 결제·주문·고객 조회, 엑셀 다운로드, 권한 관리, 운영 대시보드
+
+[Phase 7] Day 95–120 : QA·앱 마켓 심사·런칭
+- 통합 테스트, 결제 검증, Google Play·App Store 심사 대응, 운영 매뉴얼
+
+■ 마일스톤 및 산출물
+- M1 (Day 15): 기획·설계 완료 — 요구사항 정의서·화면 정의서·API 명세서 승인
+- M2 (Day 35): 디자인 완료 — Figma 디자인 시스템 + 전체 화면 디자인 승인
+- M3 (Day 60): 분석 엔진·PDF 검증 — 샘플 PDF 리포트 출력 및 알고리즘 테스트 통과
+- M4 (Day 85): 웹 베타 오픈 — 웹 챗봇·결제·PDF 다운로드 end-to-end 시연
+- M5 (Day 95): 앱 빌드 제출 — Android·iOS 빌드 마켓 심사 제출
+- M6 (Day 120): 운영 런칭 — 웹·앱 정식 오픈 + 운영 매뉴얼 인계
+- 최종 산출물: 디자인 원본(Figma), 기획 설계서, 소스 코드 전체, 마켓 등록 자료, 운영 매뉴얼
+
+■ 미팅 시 협의 필요 사항
+- 외부 유료 만세력 API 선정 (CJ 만세력 API / 디비스마트 / 자체 추천)
+- 성명학 알고리즘 자료(엑셀·문서) 전달 일정 및 검토 방식
+- PG사 결정 (토스페이먼츠 / 포트원 / 기타)
+- iOS 인앱 결제(IAP) 적용 여부 및 가격 정책
+- 월 단위 유지보수·고도화 범위 및 단가
+- 운영 환경(AWS / Cloudflare) 및 도메인 보유 현황
+
+---
+
+<유사 프로젝트 진행 경험>
+
+▶ Fortune App — 사주 기반 운세 앱 (2024.07~2024.09, 3개월)
+- 프로젝트 유형: B2C 모바일 앱 / 운세 / 라이프스타일
+- 핵심 기능: 사주(四柱) 분석 엔진(LF3) 연동, 행운의 번호 추천, 궁합 분석, 포인트·데일리 체크인 리워드, Google/Apple SSO, 자체 광고 SDK, 운세 결과 스크린샷 공유
+- 유사점: 사주·운세 도메인 100% 일치, Flutter 크로스플랫폼(Android·iOS) 동시 출시, 사주 분석 API 연동·결과 정규화·시각화 패턴 직접 이식 가능, 회원·포인트·결제 구조 재활용
+- 기술 스택: Flutter 3.22, Dart, Firebase, Node.js, BLoC/Cubit, Retrofit+Dio, AutoRoute
+
+▶ AI Agent — AI-Native 개발 프레임워크 (진행 중, 47일 236 커밋)
+- 프로젝트 유형: AI / 자동화 / 멀티 에이전트 챗봇
+- 핵심 기능: 멀티 LLM(Claude·Gemini·Codex·Jules) 오케스트레이션, 134+ 스킬 모듈, MCP 통합, 페르소나 기반 챗봇 설계, 품질 게이트 자동화
+- 유사점: AI 분석관 챗봇 페르소나 설계·대화 흐름·프롬프트 엔지니어링 노하우 직접 이식, LLM 호출 비용·캐싱 최적화, fallback·재시도 패턴
+- 기술 스택: TypeScript, Claude Agent SDK, MCP, Hono, React/Vite, PostgreSQL
+
+▶ Series-B — VC 펀드 관리 플랫폼 (2023.11~2024.12, 14개월)
+- 프로젝트 유형: 핀테크 / VC / 펀드 관리 / AI 보고서
+- 핵심 기능: AI 투자 보고서 자동 생성(ChatGPT), VICS 규제 5종 양식 PDF 출력, NICE KYC, 5계층 보안, 관리자 대시보드, 결재 워크플로우
+- 유사점: PDF 리포트 자동 생성(한글 폰트·표·차트 임베딩 노하우), AI 자연어 보고서 생성·요약, 관리자 페이지(결제·주문·고객 조회·엑셀 다운로드) 패턴 재활용
+- 기술 스택: Next.js 13, NestJS 10, MySQL, Lexical, Yjs, AWS, OpenAI API
+
+---
+
+<사용 기술과 툴>
+
+▶ 개발 기술
+- 모바일 앱: Flutter (Android·iOS 단일 코드베이스)
+- 프론트엔드: Next.js 14, React 18, TypeScript, Tailwind CSS
+- 백엔드: NestJS 10, Node.js, TypeScript
+- 데이터베이스: PostgreSQL, Redis (캐싱)
+- PDF·시각화: Puppeteer, PDFKit, Chart.js, ECharts
+- AI 챗봇: OpenAI API, Claude API
+- 결제: 토스페이먼츠 / 포트원
+- 디자인: Figma
+
+▶ 개발 도구 및 인프라
+- 버전 관리: GitHub
+- CI/CD: GitHub Actions
+- 클라우드: AWS / Cloudflare (프로젝트 특성에 맞게 선택)
+- 컨테이너: Docker
+
+▶ 커뮤니케이션
+- 일일 진행 공유: Slack 또는 카카오톡
+- 주간 미팅: Zoom / Google Meet
+- 문서 공유: Notion 또는 Google Docs
+- 이슈 트래킹: GitHub Issues 또는 Linear
+```
+
+### 6.6 관련 포트폴리오 추천 (위시켓 "관련 포트폴리오" 필드)
+1. **Fortune App** — 사주(四柱) 분석 엔진 직접 연동 + Flutter 크로스플랫폼 운세 앱 (도메인 100% 일치)
+2. **AI Agent** — 멀티 LLM 챗봇 / 페르소나 / 프롬프트 엔지니어링 (AI 분석관 챗봇 코어 경험)
+3. **Series-B** — AI 보고서 자동 생성 + PDF 5종 양식 출력 + 관리자 대시보드 (PDF·관리자 도메인)
+
